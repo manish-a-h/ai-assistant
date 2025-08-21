@@ -1,0 +1,8 @@
+ultralytics
+opencv-python
+numpy
+easyocr
+pyttsx3
+torch
+torchvision
+pillow
